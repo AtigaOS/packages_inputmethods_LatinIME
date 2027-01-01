@@ -272,17 +272,22 @@ public final class Farsi extends LayoutBase {
                     // U+2074: "⁴" SUPERSCRIPT FOUR
                     .replaceKeyOfLabel("4", key("\u06F4", joinMoreKeys("4", "\u2074")))
                     // U+06F5: "۵" EXTENDED ARABIC-INDIC DIGIT FIVE
+                    // U+2075: "⁵" SUPERSCRIPT FIVE
                     // U+215D: "⅝" VULGAR FRACTION FIVE EIGHTHS
-                    .replaceKeyOfLabel("5", key("\u06F5", joinMoreKeys("5", "\u215D")))
+                    .replaceKeyOfLabel("5", key("\u06F5", joinMoreKeys("5", "\u2075", "\u215D")))
                     // U+06F6: "۶" EXTENDED ARABIC-INDIC DIGIT SIX
-                    .replaceKeyOfLabel("6", key("\u06F6", moreKey("6")))
+                    // U+2076: "⁶" SUPERSCRIPT SIX
+                    .replaceKeyOfLabel("6", key("\u06F6", joinMoreKeys("6", "\u2076")))
                     // U+06F7: "۷" EXTENDED ARABIC-INDIC DIGIT SEVEN
+                    // U+2077: "⁷" SUPERSCRIPT SEVEN
                     // U+215E: "⅞" VULGAR FRACTION SEVEN EIGHTHS
-                    .replaceKeyOfLabel("7", key("\u06F7", joinMoreKeys("7", "\u215E")))
+                    .replaceKeyOfLabel("7", key("\u06F7", joinMoreKeys("7", "\u2077", "\u215E")))
                     // U+06F8: "۸" EXTENDED ARABIC-INDIC DIGIT EIGHT
-                    .replaceKeyOfLabel("8", key("\u06F8", moreKey("8")))
+                    // U+2078: "⁸" SUPERSCRIPT EIGHT
+                    .replaceKeyOfLabel("8", key("\u06F8", joinMoreKeys("8", "\u2078")))
                     // U+06F9: "۹" EXTENDED ARABIC-INDIC DIGIT NINE
-                    .replaceKeyOfLabel("9", key("\u06F9", moreKey("9")))
+                    // U+2079: "⁹" SUPERSCRIPT NINE
+                    .replaceKeyOfLabel("9", key("\u06F9", joinMoreKeys("9", "\u2079")))
                     // U+066C: "٬" ARABIC THOUSANDS SEPARATOR
                     .replaceKeyOfLabel("@", key("\u066C", moreKey("@")))
                     // U+066B: "٫" ARABIC DECIMAL SEPARATOR
@@ -290,10 +295,11 @@ public final class Farsi extends LayoutBase {
                     // U+06F0: "۰" EXTENDED ARABIC-INDIC DIGIT ZERO
                     // U+066B: "٫" ARABIC DECIMAL SEPARATOR
                     // U+066C: "٬" ARABIC THOUSANDS SEPARATOR
+                    // U+2070: "⁰" SUPERSCRIPT ZERO
                     // U+207F: "ⁿ" SUPERSCRIPT LATIN SMALL LETTER N
                     // U+2205: "∅" EMPTY SET
                     .replaceKeyOfLabel("0", key("\u06F0",
-                            joinMoreKeys("0", "\u066B", "\u066C", "\u207F", "\u2205")))
+                            joinMoreKeys("0", "\u066B", "\u066C", "\u2070", "\u207F", "\u2205")))
                     // U+066A: "٪" ARABIC PERCENT SIGN
                     // U+2030: "‰" PER MILLE SIGN
                     .replaceKeyOfLabel("%", key("\u066A", joinMoreKeys("%", "\u2030")))

@@ -146,16 +146,22 @@
     <string name="morekeys_symbols_3">&#x00B3;,&#x00BE;,&#x215C;</string>
     <!-- U+2074: "⁴" SUPERSCRIPT FOUR -->
     <string name="morekeys_symbols_4">&#x2074;</string>
-    <!-- U+215D: "⅝" VULGAR FRACTION FIVE EIGHTHS -->
-    <string name="morekeys_symbols_5">&#x215D;</string>
-    <string name="morekeys_symbols_6"></string>
-    <!-- U+215E: "⅞" VULGAR FRACTION SEVEN EIGHTHS -->
-    <string name="morekeys_symbols_7">&#x215E;</string>
-    <string name="morekeys_symbols_8"></string>
-    <string name="morekeys_symbols_9"></string>
-    <!-- U+207F: "ⁿ" SUPERSCRIPT LATIN SMALL LETTER N
+    <!-- U+2075: "⁵" SUPERSCRIPT FIVE
+         U+215D: "⅝" VULGAR FRACTION FIVE EIGHTHS -->
+    <string name="morekeys_symbols_5">&#x2075;,&#x215D;</string>
+    <!-- U+2076: "⁶" SUPERSCRIPT SIX -->
+    <string name="morekeys_symbols_6">&#x2076;</string>
+    <!-- U+2077: "⁷" SUPERSCRIPT SEVEN
+         U+215E: "⅞" VULGAR FRACTION SEVEN EIGHTHS -->
+    <string name="morekeys_symbols_7">&#x2077;,&#x215E;</string>
+    <!-- U+2078: "⁸" SUPERSCRIPT EIGHT -->
+    <string name="morekeys_symbols_8">&#x2078;</string>
+    <!-- U+2079: "⁹" SUPERSCRIPT NINE -->
+    <string name="morekeys_symbols_9">&#x2079;</string>
+    <!-- U+2070: "⁰" SUPERSCRIPT ZERO
+         U+207F: "ⁿ" SUPERSCRIPT LATIN SMALL LETTER N
          U+2205: "∅" EMPTY SET -->
-    <string name="morekeys_symbols_0">&#x207F;,&#x2205;</string>
+    <string name="morekeys_symbols_0">&#x2070;,&#x207F;,&#x2205;</string>
     <!-- The all letters need to be mirrored are found at
          http://www.unicode.org/Public/6.1.0/ucd/BidiMirroring.txt
          U+2039: "‹" SINGLE LEFT-POINTING ANGLE QUOTATION MARK

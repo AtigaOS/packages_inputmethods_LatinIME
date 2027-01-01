@@ -311,21 +311,27 @@ public final class Hindi extends LayoutBase {
                     // U+2074: "⁴" SUPERSCRIPT FOUR
                     .replaceKeyOfLabel("4", key("\u096A", joinMoreKeys("4", "\u2074")))
                     // U+096B: "५" DEVANAGARI DIGIT FIVE
+                    // U+2075: "⁵" SUPERSCRIPT FIVE
                     // U+215D: "⅝" VULGAR FRACTION FIVE EIGHTHS
-                    .replaceKeyOfLabel("5", key("\u096B", joinMoreKeys("5", "\u215D")))
+                    .replaceKeyOfLabel("5", key("\u096B", joinMoreKeys("5", "\u2075", "\u215D")))
                     // U+096C: "६" DEVANAGARI DIGIT SIX
-                    .replaceKeyOfLabel("6", key("\u096C", moreKey("6")))
+                    // U+2076: "⁶" SUPERSCRIPT SIX
+                    .replaceKeyOfLabel("6", key("\u096C", joinMoreKeys("6", "\u2076")))
                     // U+096D: "७" DEVANAGARI DIGIT SEVEN
+                    // U+2077: "⁷" SUPERSCRIPT SEVEN
                     // U+215E: "⅞" VULGAR FRACTION SEVEN EIGHTHS
-                    .replaceKeyOfLabel("7", key("\u096D", joinMoreKeys("7", "\u215E")))
+                    .replaceKeyOfLabel("7", key("\u096D", joinMoreKeys("7", "\u2077", "\u215E")))
                     // U+096E: "८" DEVANAGARI DIGIT EIGHT
-                    .replaceKeyOfLabel("8", key("\u096E", moreKey("8")))
+                    // U+2078: "⁸" SUPERSCRIPT EIGHT
+                    .replaceKeyOfLabel("8", key("\u096E", joinMoreKeys("8", "\u2078")))
                     // U+096F: "९" DEVANAGARI DIGIT NINE
-                    .replaceKeyOfLabel("9", key("\u096F", moreKey("9")))
+                    // U+2079: "⁹" SUPERSCRIPT NINE
+                    .replaceKeyOfLabel("9", key("\u096F", joinMoreKeys("9", "\u2079")))
                     // U+0966: "०" DEVANAGARI DIGIT ZERO
+                    // U+2070: "⁰" SUPERSCRIPT ZERO
                     // U+207F: "ⁿ" SUPERSCRIPT LATIN SMALL LETTER N
                     // U+2205: "∅" EMPTY SET
-                    .replaceKeyOfLabel("0", key("\u0966", joinMoreKeys("0", "\u207F", "\u2205")))
+                    .replaceKeyOfLabel("0", key("\u0966", joinMoreKeys("0", "\u2070", "\u207F", "\u2205")))
                     .build();
         }
     }

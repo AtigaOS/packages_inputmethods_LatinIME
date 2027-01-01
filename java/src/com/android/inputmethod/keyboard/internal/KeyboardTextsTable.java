@@ -411,16 +411,22 @@ public final class KeyboardTextsTable {
         /* morekeys_symbols_3 */ "\u00B3,\u00BE,\u215C",
         // U+2074: "⁴" SUPERSCRIPT FOUR
         /* morekeys_symbols_4 */ "\u2074",
+        // U+2075: "⁵" SUPERSCRIPT FIVE
         // U+215D: "⅝" VULGAR FRACTION FIVE EIGHTHS
-        /* morekeys_symbols_5 */ "\u215D",
-        /* morekeys_symbols_6 */ EMPTY,
+        /* morekeys_symbols_5 */ "\u2075,\u215D",
+        // U+2076: "⁶" SUPERSCRIPT SIX
+        /* morekeys_symbols_6 */ "\u2076",
+        // U+2077: "⁷" SUPERSCRIPT SEVEN
         // U+215E: "⅞" VULGAR FRACTION SEVEN EIGHTHS
-        /* morekeys_symbols_7 */ "\u215E",
-        /* morekeys_symbols_8 */ EMPTY,
-        /* morekeys_symbols_9 */ EMPTY,
+        /* morekeys_symbols_7 */ "\u2077,\u215E",
+        // U+2078: "⁸" SUPERSCRIPT EIGHT
+        /* morekeys_symbols_8 */ "\u2078",
+        // U+2079: "⁹" SUPERSCRIPT NINE
+        /* morekeys_symbols_9 */ "\u2079",
+        // U+2070: "⁰" SUPERSCRIPT ZERO
         // U+207F: "ⁿ" SUPERSCRIPT LATIN SMALL LETTER N
         // U+2205: "∅" EMPTY SET
-        /* morekeys_symbols_0 */ "\u207F,\u2205",
+        /* morekeys_symbols_0 */ "\u2070,\u207F,\u2205",
         /* morekeys_am_pm */ "!fixedColumnOrder!2,!hasLabels!,!text/keylabel_time_am,!text/keylabel_time_pm",
         /* keyspec_settings */ "!icon/settings_key|!code/key_settings",
         /* keyspec_shortcut */ "!icon/shortcut_key|!code/key_shortcut",

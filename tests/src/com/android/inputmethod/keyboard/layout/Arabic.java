@@ -285,24 +285,30 @@ public final class Arabic extends LayoutBase {
                     // U+2074: "⁴" SUPERSCRIPT FOUR
                     .replaceKeyOfLabel("4", key("\u0664", joinMoreKeys("4", "\u2074")))
                     // U+0665: "٥" ARABIC-INDIC DIGIT FIVE
+                    // U+2075: "⁵" SUPERSCRIPT FIVE
                     // U+215D: "⅝" VULGAR FRACTION FIVE EIGHTHS
-                    .replaceKeyOfLabel("5", key("\u0665", joinMoreKeys("5", "\u215D")))
+                    .replaceKeyOfLabel("5", key("\u0665", joinMoreKeys("5", "\u2075", "\u215D")))
                     // U+0666: "٦" ARABIC-INDIC DIGIT SIX
-                    .replaceKeyOfLabel("6", key("\u0666", moreKey("6")))
+                    // U+2076: "⁶" SUPERSCRIPT SIX
+                    .replaceKeyOfLabel("6", key("\u0666", joinMoreKeys("6", "\u2076")))
                     // U+0667: "٧" ARABIC-INDIC DIGIT SEVEN
+                    // U+2077: "⁷" SUPERSCRIPT SEVEN
                     // U+215E: "⅞" VULGAR FRACTION SEVEN EIGHTHS
-                    .replaceKeyOfLabel("7", key("\u0667", joinMoreKeys("7", "\u215E")))
+                    .replaceKeyOfLabel("7", key("\u0667", joinMoreKeys("7", "\u2077", "\u215E")))
                     // U+0668: "٨" ARABIC-INDIC DIGIT EIGHT
-                    .replaceKeyOfLabel("8", key("\u0668", moreKey("8")))
+                    // U+2078: "⁸" SUPERSCRIPT EIGHT
+                    .replaceKeyOfLabel("8", key("\u0668", joinMoreKeys("8", "\u2078")))
                     // U+0669: "٩" ARABIC-INDIC DIGIT NINE
-                    .replaceKeyOfLabel("9", key("\u0669", moreKey("9")))
+                    // U+2079: "⁹" SUPERSCRIPT NINE
+                    .replaceKeyOfLabel("9", key("\u0669", joinMoreKeys("9", "\u2079")))
                     // U+0660: "٠" ARABIC-INDIC DIGIT ZERO
                     // U+066B: "٫" ARABIC DECIMAL SEPARATOR
                     // U+066C: "٬" ARABIC THOUSANDS SEPARATOR
+                    // U+2070: "⁰" SUPERSCRIPT ZERO
                     // U+207F: "ⁿ" SUPERSCRIPT LATIN SMALL LETTER N
                     // U+2205: "∅" EMPTY SET
                     .replaceKeyOfLabel("0", key("\u0660",
-                            joinMoreKeys("0", "\u066B", "\u066C", "\u207F", "\u2205")))
+                            joinMoreKeys("0", "\u066B", "\u066C", "\u2070", "\u207F", "\u2205")))
                     // U+066A: "٪" ARABIC PERCENT SIGN
                     // U+2030: "‰" PER MILLE SIGN
                     .replaceKeyOfLabel("%", key("\u066A", joinMoreKeys("%", "\u2030")))

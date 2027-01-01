@@ -134,15 +134,22 @@ public class Symbols extends AbstractLayoutBase {
                     key("3", joinMoreKeys("\u00B3", "\u00BE", "\u215C")),
                     // U+2074: "⁴" SUPERSCRIPT FOUR
                     key("4", moreKey("\u2074")),
+                    // U+2075: "⁵" SUPERSCRIPT FIVE
                     // U+215D: "⅝" VULGAR FRACTION FIVE EIGHTHS
-                    key("5", moreKey("\u215D")),
-                    "6",
+                    key("5", joinMoreKeys("\u2075", "\u215D")),
+                    // U+2076: "⁶" SUPERSCRIPT SIX
+                    key("6", moreKey("\u2076")),
+                    // U+2077: "⁷" SUPERSCRIPT SEVEN
                     // U+215E: "⅞" VULGAR FRACTION SEVEN EIGHTHS
-                    key("7", moreKey("\u215E")),
-                    "8", "9",
+                    key("7", joinMoreKeys("\u2077", "\u215E")),
+                    // U+2078: "⁸" SUPERSCRIPT EIGHT
+                    key("8", moreKey("\u2078")),
+                    // U+2079: "⁹" SUPERSCRIPT NINE
+                    key("9", moreKey("\u2079")),
+                    // U+2070: "⁰" SUPERSCRIPT ZERO
                     // U+207F: "ⁿ" SUPERSCRIPT LATIN SMALL LETTER N
                     // U+2205: "∅" EMPTY SET
-                    key("0", joinMoreKeys("\u207F", "\u2205")))
+                    key("0", joinMoreKeys("\u2070", "\u207F", "\u2205")))
             .setKeysOfRow(2,
                     key("@"), key("#"), key(CURRENCY),
                     // U+2030: "‰" PER MILLE SIGN
